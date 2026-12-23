@@ -65,10 +65,11 @@
   <h2>1. Summary</h2>
   <p>Driving Licence Test India (&ldquo;the app&rdquo;) is an offline study aid for the Indian learner&rsquo;s licence (LL) theory test, in English and Hindi, published by <strong>TeamCoolApps</strong>. It is an independent app, not affiliated with MoRTH, Parivahan or Sarathi, any State transport department or any RTO.</p>
   <ul>
-    <li>The app <strong>collects no personal data</strong>. There is no account and no sign-in.</li>
-    <li>All signs, questions, rules, lessons and voice recordings are installed with the app. The app <strong>has no internet permission</strong>, so it cannot send or download anything itself.</li>
+    <li>The developer <strong>collects no personal data</strong>. There is no account and no sign-in.</li>
+    <li>All signs, questions, rules, lessons and voice recordings are installed with the app. Studying never uses the network.</li>
     <li>Your learning progress and settings are stored <strong>only in the app&rsquo;s private storage on your device</strong>.</li>
-    <li>There are <strong>no advertising, analytics, crash-reporting or social SDKs</strong> in the app.</li>
+    <li>The app contains <strong>advertising</strong> through Google AdMob: one banner on the Home and Learn screens, never during a lesson, quiz or mock test. Ads are switched off until <strong>1 September 2027</strong>; until then the advertising and consent SDKs are not started and collect nothing.</li>
+    <li>There are <strong>no analytics, crash-reporting or social SDKs</strong> in the app.</li>
     <li>Links to official sources, sign picture credits and this policy open in your browser. Those websites have their own privacy policies.</li>
     <li>If you choose to write to us, your own email app sends the message and we receive what you put in it.</li>
   </ul>
@@ -76,8 +77,19 @@
 
 <section class="card">
   <h2>2. Data we collect</h2>
-  <p>The developer (<strong>TeamCoolApps</strong>) <strong>collects nothing</strong> through this app. It does not collect your name, email address, phone number, contacts, location, photos, files, advertising ID or usage statistics, and it has no server of its own.</p>
-  <p>The only information that can reach us is an email you decide to send with <em>Contact us</em>: we then see your email address and what you wrote. We use it only to answer you.</p>
+  <p>The developer (<strong>TeamCoolApps</strong>) <strong>collects nothing</strong> through this app. It does not collect your name, email address, phone number, contacts, location, photos, files or usage statistics, and it has no server of its own.</p>
+  <p>The only information that can reach the developer is an email you decide to send with <em>Contact us</em>: we then see your email address and what you wrote. We use it only to answer you.</p>
+  <p>Once ads are switched on (from 1 September 2027), the <strong>Google AdMob SDK</strong> in the app may collect the following to show and measure ads:</p>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Collected by</th></tr></thead>
+    <tbody>
+      <tr><td>Advertising ID and similar device identifiers</td><td>Serve personalised or non-personalised ads</td><td>Google AdMob</td></tr>
+      <tr><td>Device and app information, ad interactions, diagnostics</td><td>Ad delivery, measurement and fraud prevention</td><td>Google AdMob</td></tr>
+      <tr><td>IP address (approximate location)</td><td>Ad targeting and fraud prevention</td><td>Google AdMob</td></tr>
+    </tbody>
+  </table>
+  <p>This data is handled by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. The developer has no access to it. You can reset or delete your advertising ID in <em>Android Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>).</p>
+  <p>Where the law requires consent for ads (for example in the European Economic Area and the United Kingdom), Google&rsquo;s consent form is used to ask for it before any ad is requested. You can change your choice under <em>More &rarr; Ad privacy choices</em>.</p>
 </section>
 
 <section class="card">
@@ -102,16 +114,18 @@
   <table>
     <thead><tr><th>Permission</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Added by an Android library the app uses. It only lets that library check whether a network is connected; it gives no internet access, and the app sends nothing.</td></tr>
+      <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Load ads through Google AdMob (from 1 September 2027). Study content never uses the network.</td></tr>
+      <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code></td><td>Let AdMob read the advertising ID and use Android&rsquo;s ad services (added by the AdMob SDK).</td></tr>
+      <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Added by the AdMob SDK&rsquo;s libraries. The app runs no foreground service of its own.</td></tr>
     </tbody>
   </table>
-  <p>The app asks for <strong>no other permissions</strong>: no internet, location, storage, camera, microphone, contacts or notifications, and no advertising ID. None of its permissions needs your approval.</p>
+  <p>The app asks for <strong>no runtime permissions</strong>: no location, storage, camera, microphone, contacts or notifications. All the permissions above are normal permissions that Android grants without asking.</p>
   <p class="muted">Opening a link hands the address to your browser through a standard Android intent; the app never loads the page itself. The <em>Listen</em> button asks the system for a text-to-speech engine in the same way when a recording is missing.</p>
 </section>
 
 <section class="card">
   <h2>5. Network activity and third parties</h2>
-  <p>The app makes <strong>no network requests</strong>. Its libraries (user interface, local database, audio playback) run entirely on your device.</p>
+  <p>The app makes <strong>no network requests of its own</strong> and sends nothing to the developer. The one exception is advertising: from 1 September 2027, <strong>Google AdMob</strong> contacts Google&rsquo;s servers to check consent and load a banner on the Home and Learn screens, and may collect the data listed in section 2. Before that date it is not started by the app. The other libraries (user interface, local database, audio playback) run entirely on your device.</p>
   <p><strong>Links.</strong> The following open in your browser when you tap them:</p>
   <ul>
     <li>Official Indian legal texts listed under <em>More &rarr; About and sources</em>, hosted on government websites (for example <a href="https://egazette.gov.in/">egazette.gov.in</a>, <a href="https://morth.gov.in/">morth.gov.in</a>, <a href="https://transport.delhi.gov.in/">transport.delhi.gov.in</a>) and a few other public copies;</li>
@@ -126,7 +140,7 @@
 
 <section class="card">
   <h2>6. Children&rsquo;s privacy</h2>
-  <p>The app is a general-purpose study aid for learner drivers (the minimum age for a learner&rsquo;s licence in India is 16) and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children, and holds no data to review or delete beyond the local progress described in section 7.</p>
+  <p>The app is a general-purpose study aid for learner drivers (the minimum age for a learner&rsquo;s licence in India is 16) and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children, and holds no data to review or delete beyond the local progress described in section 7. Ad data handled by Google AdMob (section 2) is governed by Google&rsquo;s policies.</p>
 </section>
 
 <section class="card">
@@ -142,7 +156,7 @@
 
 <section class="card">
   <h2>8. Security</h2>
-  <p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. The app never transmits your progress or settings. If Android&rsquo;s backup service is enabled, the backup copy is handled by Google under Google&rsquo;s own security practices.</p>
+  <p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. The app never transmits your progress or settings; its only network traffic is Google AdMob&rsquo;s (from 1 September 2027). If Android&rsquo;s backup service is enabled, the backup copy is handled by Google under Google&rsquo;s own security practices.</p>
 </section>
 
 <section class="card">
